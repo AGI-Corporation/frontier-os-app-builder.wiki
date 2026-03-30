@@ -1,4 +1,4 @@
-# agent.bay Wiki - Frontier OS Agent Marketplace
+# Agent.Bay - Frontier OS Agent Marketplace
 
 Welcome to the comprehensive wiki for **agent.bay**, the premier decentralized marketplace for autonomous agents on **Frontier OS**. This wiki covers everything from core economic concepts to deep technical implementation details for developers and node operators.
 
