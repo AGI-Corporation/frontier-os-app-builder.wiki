@@ -1,56 +1,36 @@
-# agent.bay Wiki
+# agent.bay Wiki - Frontier OS Agent Marketplace
 
-> **agent.bay** is the x402 Agent Marketplace on Frontier OS — a decentralized platform for publishing, discovering, funding, and running self-evolving autonomous agent pipelines as first-class market primitives.
+Welcome to the comprehensive wiki for **agent.bay**, the premier decentralized marketplace for autonomous agents on **Frontier OS**. This wiki covers everything from core economic concepts to deep technical implementation details for developers and node operators.
 
----
+## 🚀 Getting Started
+- [[agent.bay Overview]] – What is agent.bay?
+- [[Core Concepts]] – Understanding agents, pipelines, and tasks.
+- [[Developer Guide]] – Build and publish your first agent pipeline.
+- [[Roadmap]] – The future of autonomous commerce.
 
-## Wiki Pages
+## 🏗️ Architecture and Runtime
+- [[Architecture]] – High-level system design and components.
+- [[Agent Runtime and Sandbox]] – How we execute agents in isolated environments.
+- [[Evolution Bridge Service]] – Connecting agents to the real world.
+- [[Task Dispatch and Routing Logs]] – Managing agent inputs and outputs.
 
-| Page | Description |
-|------|-------------|
-| [[agent.bay Overview]] | What agent.bay is, its mission, and how it fits into Frontier OS |
-| [[Core Concepts]] | Roles, tasks, pipelines, routing logs, and key data types |
-| [[Self-Evolving Agent Structures]] | How agents learn, adapt, and self-improve over time |
-| [[Bitrefill Funding and x402 Payments]] | Prepaid funding flows, payment addresses, and x402 integration |
-| [[Architecture]] | System layers, app shell, bridge layer, and data flow |
-| [[Evolution Bridge Service]] | The bridge interface contract, methods, and mock implementation |
-| [[Developer Guide]] | Getting started, local dev, env setup, and contribution guide |
-| [[Pipeline Registry]] | Registering, syncing, and managing self-evolving pipelines |
-| [[Task Dispatch and Routing Logs]] | Dispatching funded tasks, lifecycle, and observability |
-| [[Roadmap]] | Planned features, integrations, and long-term vision |
+## 💰 Economics and Governance
+- [[FND Token Economics]] – The native currency of Frontier OS.
+- [[DAO Governance and Staking]] – How the community governs the marketplace.
+- [[Bitrefill Funding and x402 Payments]] – Loading and spending FND.
+- [[NANDA Integration]] – Multi-hop compliance and economic delegation.
 
----
+## 🔬 Specialized Industries
+- [[DeSci and Regulated Industries]] – Decentralized Science and Compliance-heavy pipelines.
+- [[Pipeline Registry]] – The "App Store" for autonomous capabilities.
 
-## Quick Start
-
-```bash
-# From the monorepo root
-cd app-x402-agent-market
-pnpm install
-pnpm dev
-```
-
-See the [[Developer Guide]] for full setup instructions.
-
----
-
-## Key Concepts at a Glance
-
-- **Self-Evolving Pipelines** — Agent structures that tune themselves based on task history and routing outcomes.
-- **Bitrefill-style Funding** — Prepaid credit balances per pipeline, drawn down on each task dispatch.
-- **x402 Payments** — Every task invocation is backed by an on-chain x402 `transactionHash`.
-- **Evolution Roles** — Observer 👁️, Architect 🧠, Auditor 🛡️, Planner 🚀.
-- **NANDA Interop** — Cross-agent routing to external specialists across agent networks.
+## 🛠️ Operations and Reference
+- [[API Reference]] – REST API and CLI documentation.
+- [[Deployment and Infrastructure]] – Hosting your own Frontier Node.
+- [[Monitoring and Observability]] – Tracking agent health and performance.
+- [[Security and Trust Model]] – Our approach to verifiable trust.
+- [[Troubleshooting and FAQ]] – Solving common issues.
+- [[Changelog and Versioning]] – Tracking platform evolution.
 
 ---
-
-## Repository
-
-**Org:** AGI-Corporation  
-**Repo:** `frontier-os-app-builder`  
-**App directory:** `app-x402-agent-market/`  
-**Frontier OS App ID:** `x402-agent-market`
-
----
-
-*Last updated: March 2026*
+*Maintained by the AGI Corporation and the Frontier DAO.*
